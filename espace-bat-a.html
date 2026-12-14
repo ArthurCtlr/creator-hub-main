@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batiment A, ses Espace - Creator Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <details class="menu-principal">
+            <summary class="bouton-menu" aria-label="Menu de navigation">
+                <span class="icone-menu" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="texte-menu">Menu</span>
+            </summary>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Le Centre</summary>
+                            <ul>
+                                <li><a href="centre.html">Description</a></li>
+                                <li><a href="collaborateurs.html">Nos collaborateurs</a></li>
+                                <li><a href="plan.html">Plan du Site</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <!-- Exemple de sous-menu : ajoutez vous-mêmes les bâtiments et entreprises. -->
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Bâtiment A</summary>
+                            <ul>
+                                <li><a href="service-bat-a.html">Services</a></li>
+                                <li><a href="espace-bat-a.html">Espaces Réservés</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Bâtiment B</summary>
+                            <ul>
+                                <li><a href="service-bat-b.html">Services</a></li>
+                                <li><a href="espace-bat-b.html">Espaces Réservés</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Entreprises</a></summary>
+                            <ul>
+                                <li><a href="entreprises/entrepise-a.html">Pixel Studio</a></li>
+                                <li><a href="entreprises/entreprise-b.html">Motion Factory</a></li>
+                                <li><a href="entreprises/entreprise-c.html">StreamLab</a></li>
+                                <li><a href="entreprises/entreprise-d.html">Graphik Studio</a></li>
+                                <li><a href="entreprises/enterprise-e.html">Horizon Film</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <!-- Ajouter les autres rubriques ici. -->
+                </ul>
+            </nav>
+        </details>
+        <a class="logo" href="index.html"><img src="images/logo-creator-hub.png" alt="Creator Hub – Accueil"></a>
+    </header>
+
+
+    <main id="contenu-principal">
+        <section class="presentation">
+            <div>
+                <p class="surtitre">Espace réservé</p>
+                <h1>Espaces réservés du bâtiment A</h1>
+                <p>Cette page s'adresse aux entreprises et aux salariés installés dans le bâtiment A : elle rappelle quelles salles sont mutualisées et comment les réserver.</p>
+            </div>
+            <figure class="photo">
+                <img src="images/image4.png" alt="Plan du bâtiment A avec l'affectation des locaux A01 à A10, les couleurs par entreprise et les prises RJ45." width="1600" height="1150">
+                <figcaption>Plan du bâtiment A : affectation des locaux, portes et prises RJ45. <a href="images/plan-batiment-a.webp">Ouvrir en grand</a></figcaption>
+            </figure>
+        </section>
+        <!-- Remarque : en HTML seul, on ne peut pas protéger une page par un mot de passe. Cette page est « réservée » par son contenu, pas par un vrai identifiant. -->
+        <section class="contenu">
+            <h2>Salles mutualisées, à réserver</h2>
+            <p>Ces salles sont partagées entre les entreprises, selon les disponibilités :</p>
+            <ul>
+                <li><strong>A03</strong> : salle de montage vidéo 3 (4 postes)</li>
+                <li><strong>A05</strong> : salle de retouche photo 2 (3 postes)</li>
+            </ul>
+        </section>
+        <section class="contenu">
+            <h2>Réserver une salle</h2>
+            <ol>
+                <li>Choisissez la salle et le créneau souhaités.</li>
+                <li>Envoyez votre demande à l'accueil du centre (à compléter : téléphone et adresse e-mail).</li>
+                <li>Attendez la confirmation avant de venir.</li>
+            </ol>
+        </section>
+        <section class="contenu">
+            <h2>Espaces privatifs des entreprises</h2>
+            <ul>
+                <li><strong>A01</strong> : Montage vidéo 1 (Motion Factory)</li>
+                <li><strong>A02</strong> : Montage vidéo 2 (Horizon Films)</li>
+                <li><strong>A04</strong> : Retouche photo 1 (Pixel Studio)</li>
+                <li><strong>A06</strong> : Création graphique (Graphik Studio)</li>
+                <li><strong>A07</strong> : Bureau (Pixel Studio)</li>
+                <li><strong>A08</strong> : Bureau (Motion Factory)</li>
+                <li><strong>A09</strong> : Bureau (Graphik Studio)</li>
+            </ul>
+        </section>
+        <section class="contenu">
+            <h2>Local technique</h2>
+            <p>Le local A10 abrite la baie de brassage et les équipements réseau du bâtiment. Il est réservé aux équipements d'infrastructure : les résidents n'y ont pas accès.</p>
+        </section>
+        <section class="contenu">
+            <h2>Documents utiles</h2>
+            <ul>
+                <!-- Quand les documents existent, transformez chaque ligne en lien : <li><a href="documents/reglement.pdf">Règlement intérieur</a></li> -->
+                <li>Règlement intérieur du bâtiment A</li>
+                <li>Consignes de sécurité</li>
+            </ul>
+            <p>Les services et le détail des salles sont présentés sur la page <a href="service-bat-a.html">Services du bâtiment A</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Creator Hub — Projet BTS SIO</p>
+    </footer>
+</body>
+</html>

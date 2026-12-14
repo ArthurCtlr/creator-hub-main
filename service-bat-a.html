@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bâtiment A, ses Services - Creator Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <details class="menu-principal">
+            <summary class="bouton-menu" aria-label="Menu de navigation">
+                <span class="icone-menu" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="texte-menu">Menu</span>
+            </summary>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Le Centre</summary>
+                            <ul>
+                                <li><a href="centre.html">Description</a></li>
+                                <li><a href="collaborateurs.html">Nos collaborateurs</a></li>
+                                <li><a href="plan.html">Plan du Site</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <!-- Exemple de sous-menu : ajoutez vous-mêmes les bâtiments et entreprises. -->
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Bâtiment A</summary>
+                            <ul>
+                                <li><a href="service-bat-a.html">Services</a></li>
+                                <li><a href="espace-bat-a.html">Espaces Réservés</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Bâtiment B</summary>
+                            <ul>
+                                <li><a href="service-bat-b.html">Services</a></li>
+                                <li><a href="espace-bat-b.html">Espaces Réservés</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="sous-menu">
+                            <summary>Entreprises</a></summary>
+                            <ul>
+                                <li><a href="entreprises/entrepise-a.html">Pixel Studio</a></li>
+                                <li><a href="entreprises/entreprise-b.html">Motion Factory</a></li>
+                                <li><a href="entreprises/entreprise-c.html">StreamLab</a></li>
+                                <li><a href="entreprises/entreprise-d.html">Graphik Studio</a></li>
+                                <li><a href="entreprises/enterprise-e.html">Horizon Film</a></li>
+                                <!-- Ajouter les autres liens ici. -->
+                            </ul>
+                        </details>
+                    </li>
+                    <!-- Ajouter les autres rubriques ici. -->
+                </ul>
+            </nav>
+        </details>
+        <a class="logo" href="index.html"><img src="images/logo-creator-hub.png" alt="Creator Hub – Accueil"></a>
+    </header>
+
+   <main id="contenu-principal">
+        <section class="presentation">
+            <div>
+                <p class="surtitre">Bâtiment A</p>
+                <h1>Bâtiment A : production et postproduction</h1>
+                <p>Le bâtiment A accueille les activités qui demandent des postes performants : montage vidéo, retouche photo et conception graphique. Il compte 10 locaux, 28 ordinateurs et 44 prises RJ45.</p>
+            </div>
+            <figure class="photo">
+                <img src="images/image5.png" alt="Salle de montage vidéo : plusieurs postes avec grands écrans de montage, enceintes de monitoring et panneaux acoustiques." width="1200" height="900">
+                <figcaption>Une salle de montage vidéo (illustration générée).</figcaption>
+            </figure>
+        </section>
+        <section class="contenu">
+            <h2>Nos services</h2>
+            <div class="cartes">
+                <article class="carte">
+                    <h3>Montage vidéo</h3>
+                    <p>Trois salles de montage (A01, A02, A03) équipées de 4 postes chacune. A03 est mutualisée entre les résidents.</p>
+                </article>
+                <article class="carte">
+                    <h3>Retouche photo</h3>
+                    <p>Deux salles de retouche (A04, A05) équipées de 3 postes chacune. A05 est mutualisée entre les résidents.</p>
+                </article>
+                <article class="carte">
+                    <h3>Création graphique</h3>
+                    <p>Une salle dédiée au design et à l'animation (A06), avec 4 postes.</p>
+                </article>
+                <article class="carte">
+                    <h3>Bureaux</h3>
+                    <p>Trois bureaux privatifs (A07, A08, A09) pour les entreprises résidentes.</p>
+                </article>
+                <article class="carte">
+                    <h3>Local technique</h3>
+                    <p>Le local A10 abrite la baie de brassage principale du centre.</p>
+                </article>
+            </div>
+        </section>
+        <section class="contenu">
+            <h2>Les locaux du bâtiment A</h2>
+            <div class="defilement">
+            <table class="tableau tableau-salles">
+                <caption>Locaux du bâtiment A</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Local</th>
+                        <th scope="col">Utilisation</th>
+                        <th scope="col">Occupant</th>
+                        <th scope="col">PC</th>
+                        <th scope="col">Prises RJ45</th>
+                    </tr>
+                </thead>
+                <tr>
+                    <th scope="row">A01</th>
+                    <td>Montage vidéo 1</td>
+                    <td>Motion Factory</td>
+                    <td>4</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <th scope="row">A02</th>
+                    <td>Montage vidéo 2</td>
+                    <td>Horizon Films</td>
+                    <td>4</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <th scope="row">A03</th>
+                    <td>Montage vidéo 3</td>
+                    <td>Mutualisé</td>
+                    <td>4</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <th scope="row">A04</th>
+                    <td>Retouche photo 1</td>
+                    <td>Pixel Studio</td>
+                    <td>3</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th scope="row">A05</th>
+                    <td>Retouche photo 2</td>
+                    <td>Mutualisé</td>
+                    <td>3</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th scope="row">A06</th>
+                    <td>Création graphique</td>
+                    <td>Graphik Studio</td>
+                    <td>4</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <th scope="row">A07</th>
+                    <td>Bureau</td>
+                    <td>Pixel Studio</td>
+                    <td>2</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th scope="row">A08</th>
+                    <td>Bureau</td>
+                    <td>Motion Factory</td>
+                    <td>2</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th scope="row">A09</th>
+                    <td>Bureau</td>
+                    <td>Graphik Studio</td>
+                    <td>2</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th scope="row">A10</th>
+                    <td>Local technique (baie principale)</td>
+                    <td>Creator Hub</td>
+                    <td>0</td>
+                    <td>4</td>
+                </tr>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="3">Total</th>
+                        <td>28</td>
+                        <td>44</td>
+                    </tr>
+                </tfoot>
+            </table>
+            </div>
+        </section>
+        <section class="contenu">
+            <h2>Plan du bâtiment A</h2>
+            <figure class="photo">
+                <img src="images/image4.png" alt="Plan du bâtiment A : cinq locaux au nord (A01 à A05), un couloir central de 3 m, puis cinq locaux au sud (A06 à A10), colorés selon l'entreprise occupante." width="1600" height="1150">
+                <figcaption>Plan du bâtiment A : une couleur par entreprise, gris pour les salles mutualisées. <a href="images/plan-batiment-a.webp">Ouvrir en grand</a></figcaption>
+            </figure>
+        </section>
+        <section class="contenu">
+            <h2>Espace des résidents</h2>
+            <p>Vous travaillez dans le bâtiment A ? Retrouvez vos informations dans l'<a href="espace-bat-a.html">espace réservé du bâtiment A</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Creator Hub — Projet BTS SIO</p>
+    </footer>
+</body>
+</html>

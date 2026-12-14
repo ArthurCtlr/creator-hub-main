@@ -1,0 +1,280 @@
+/* Couleurs inspirées du logo Creator Hub. */
+:root {
+    --encre: #10233f;
+    --violet: #7928dc;
+    --bleu: #245be0;
+    --cyan: #00b8d5;
+    --fond: #ffffff;
+    --gris: #57647a;
+    --bordure: #e3e7ef;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--encre);
+    background: var(--fond);
+    line-height: 1.65;
+}
+
+a { color: inherit; }
+
+/* En-tête et logo */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110px;
+    background: white;
+    border-bottom: 3px solid transparent;
+    border-image: linear-gradient(90deg, var(--violet), var(--bleu), var(--cyan)) 1;
+}
+
+.logo img {
+    display: block;
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+}
+
+/* Le menu fonctionne avec details/summary, sans JavaScript. */
+.menu-principal { position: absolute; left: 5%; }
+summary { cursor: pointer; }
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--bleu); outline-offset: 4px; }
+
+.bouton-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    list-style: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+.bouton-menu::-webkit-details-marker { display: none; }
+.icone-menu { display: grid; gap: 5px; }
+.icone-menu span {
+    width: 25px;
+    height: 3px;
+    display: block;
+    border-radius: 2px;
+    background: var(--encre);
+}
+.menu-principal[open] .icone-menu span:first-child { transform: translateY(8px) rotate(45deg); }
+.menu-principal[open] .icone-menu span:nth-child(2) { opacity: 0; }
+.menu-principal[open] .icone-menu span:last-child { transform: translateY(-8px) rotate(-45deg); }
+
+.navigation {
+    position: fixed;
+    top: 110px;
+    bottom: 0;
+    left: 0;
+    width: min(320px, 85vw);
+    overflow-y: auto;
+    padding: 28px;
+    background: white;
+    border-right: 1px solid var(--bordure);
+    box-shadow: 12px 0 35px #10233f18;
+}
+.navigation ul { list-style: none; padding: 0; margin: 0; }
+.navigation a, .sous-menu summary {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.navigation a:hover, .sous-menu summary:hover, .navigation a[aria-current="page"] {
+    background: #f3efff;
+    color: #6121ba;
+}
+.sous-menu summary { list-style: none; }
+.sous-menu summary::-webkit-details-marker { display: none; }
+.sous-menu summary::after { content: '+'; float: right; color: var(--bleu); }
+.sous-menu[open] summary::after { content: '−'; }
+.sous-menu ul { margin-left: 14px; padding-left: 10px; border-left: 2px solid var(--cyan); }
+
+/* Contenu : blocs de départ à modifier. */
+main { flex: 1; width: min(1120px, 90%); margin: 0 auto; }
+.presentation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 60px;
+    align-items: center;
+    padding: 76px 0 56px;
+}
+.surtitre {
+    color: #6121ba;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+h1 { margin: 10px 0 20px; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -2px; }
+h1::after {
+    content: '';
+    display: block;
+    width: 76px;
+    height: 5px;
+    margin-top: 22px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--violet), var(--cyan));
+}
+p { color: var(--gris); margin: 12px 0; }
+
+/* Images des deux types de sections */
+.emplacement-image,
+.emplacement-image-2 {
+    min-height: 300px;
+    min-width: 0;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 22px;
+    color: var(--gris);
+}
+
+.emplacement-image img,
+.emplacement-image-2 img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Section classique : titre et texte l'un sous l'autre */
+.contenu {
+    padding: 32px 0 60px;
+    border-top: 1px solid var(--bordure);
+}
+
+/* Section avec une image et un bloc de texte : deux colonnes */
+.contenu:has(> .emplacement-image),
+.contenu:has(> .emplacement-image-2) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 60px;
+    align-items: center;
+}
+
+h2 { font-size: 28px; margin: 0 0 12px; }
+.contenu p { max-width: 760px; }
+
+/* Photos et illustrations des pages du centre et des bâtiments */
+.photo {
+    min-width: 0;
+    margin: 0;
+}
+.photo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+.photo figcaption {
+    margin-top: 8px;
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* Cartes des services, entreprises et collaborateurs */
+.cartes, .galerie {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 20px;
+}
+.carte {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+.carte h3 { margin: 12px 0; font-size: 19px; }
+.carte .emplacement-image {
+    min-height: 0;
+    border: 0;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+.carte .emplacement-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.chiffre-carte { text-align: center; }
+.chiffre-carte .chiffre {
+    color: var(--violet);
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Tableaux des salles et des équipements */
+.defilement { max-width: 100%; overflow-x: auto; }
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+.tableau caption {
+    text-align: left;
+    color: var(--gris);
+    margin-bottom: 10px;
+}
+.tableau th, .tableau td {
+    padding: 10px 12px;
+    border: 1px solid var(--bordure);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+.tableau thead th { background: var(--encre); color: white; }
+.tableau tbody tr:nth-child(even) { background: #f7f8fb; }
+.tableau tfoot { font-weight: bold; background: #f3efff; }
+.tableau-salles { min-width: 580px; }
+
+/* Plan du site et accès clavier */
+.liste-plan ul { margin: 8px 0 14px; }
+.contenu li { margin-bottom: 5px; }
+.lien-saut {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 20;
+    padding: 8px 14px;
+    background: white;
+    transform: translateY(-200%);
+}
+.lien-saut:focus { transform: translateY(0); }
+
+footer { border-top: 1px solid var(--bordure); padding: 24px 5%; font-size: 13px; }
+footer p { margin: 0; }
+
+/* Adaptation aux petits écrans */
+@media (max-width: 700px) {
+    header { height: 90px; }
+    .logo img { width: 78px; height: 78px; }
+    .navigation { top: 90px; }
+    .texte-menu { display: none; }
+    .presentation { grid-template-columns: 1fr; gap: 28px; padding: 40px 0; }
+    .emplacement-image,
+    .emplacement-image-2 { min-height: 210px; }
+    .contenu:has(> .emplacement-image),
+    .contenu:has(> .emplacement-image-2) {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .contenu { padding: 28px 0 40px; }
+    .cartes, .galerie { grid-template-columns: 1fr; }
+    .tableau th, .tableau td { padding: 8px; }
+    .contenu > .tableau { display: block; overflow-x: auto; }
+
+}
