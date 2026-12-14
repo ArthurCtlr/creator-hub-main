@@ -13,5 +13,5 @@ Nous sommes une équipe de 4 étudiants :
 
 ## Documentation
 
-- [Mission Web](./Markdown/mission-web.md)  
-- [Mission Réseau](./Markdown/mission-reseau.md)
+- [Mission Web](./markdown/mission-web.md)  
+- [Mission Réseau](./markdown/mission-reseau.md)
